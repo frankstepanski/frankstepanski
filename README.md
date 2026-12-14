@@ -6,7 +6,7 @@
 - 🎖️ Certified ScrumMaster (via Scrum Alliance)
 - 👁️ Always on the lookout for <a href="https://www.deeplearning.ai/">new AI resources</a> to learn and grow as a professional.
 - 📚 Working towards <a href="https://aws.amazon.com/certification/certified-developer-associate/">AWS Certified Developer - Associate</a> and <a href="https://anthropic.skilljar.com/claude-certified-architect-foundations-access-request">Claude Certified Architect</a>.
-- 🧠 2026 Learning Goals: <a href="https://www.amazon.com/Understanding-Distributed-Systems-Second-applications/dp/1838430210/">Distributed Systems</a>, and <a href="https://www.udemy.com/course/design-microservices-architecture-with-patterns-principles/">Microservices Architecture</a>.
+- 🧠 2027 Learning Goals: <a href="https://www.amazon.com/Understanding-Distributed-Systems-Second-applications/dp/1838430210/">Distributed Systems</a>, and <a href="https://www.udemy.com/course/design-microservices-architecture-with-patterns-principles/">Microservices Architecture</a>.
 - 🐶 Love helping others practice interview skills in technical, algorithms, and system-design.
 - ⚡ 2027 Travel: Yosemite National Park in April and Japan in summer, climbing Mt Fuji 🗻.
 - 🎯 Career Goal: Tech Lead
